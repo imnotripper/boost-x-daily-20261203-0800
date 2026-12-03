@@ -19,7 +19,7 @@ One public X account ([@ahmadsubhan_](https://x.com/ahmadsubhan_)) published fou
 | 1 | _pending_ | https://x.com/makefunai/status/2127714998575321542 (Daymaker — the floor post) | `makefun-forest-curtain-violet` |
 | 2 | _pending_ | https://x.com/makefunai/status/2127762996738888175 (Felix) | `makefun-grove-shipyard-shamrock` |
 | 3 | _pending_ | https://x.com/makefunai/status/2127815299768492175 (Wave AI) | `makefun-lion-cradle-sycamore` |
-| 4 | _pending_ | _4th pool post, being verified_ | `makefun-melody-festival-thistle` |
+| 4 | _pending_ | https://x.com/makefunai/status/2128283798706217384 (Kleo) | `makefun-melody-festival-thistle` |
 
 ## The program
 
